@@ -24,7 +24,7 @@ const sources = Object.fromEntries(fs.readdirSync(src).filter(f => f.endsWith('.
 // Runs inside the browser: renders one component tree to HTML.
 function renderPage({ sources, entry }) {
   class DCLogic { constructor(props) { this.props = props || {}; } }
-  const comps = {}, helmets = [], heads = [], mounts = [];
+  const comps = {}, helmets = [], heads = [], mounts = [], icons = [];
   const HOLE = /\{\{\s*([\w.$]+)\s*\}\}/g;
   const ONE = /^\s*\{\{\s*([\w.$]+)\s*\}\}\s*$/;
   const get = (scope, p) => p.split('.').reduce((o, k) => (o == null ? undefined : o[k]), scope);
@@ -43,6 +43,7 @@ function renderPage({ sources, entry }) {
     const helmet = xdc.querySelector(':scope > helmet');
     if (helmet) { helmets.push(helmet.innerHTML); helmet.remove(); }
     doc.head.querySelectorAll('link[rel=stylesheet]').forEach(l => heads.push(l.getAttribute('href')));
+    doc.head.querySelectorAll('link[rel=icon]').forEach(l => icons.push(l.outerHTML));
     if (Cls.prototype.componentDidMount) mounts.push(code);
     return (comps[name] = { Cls, xdc });
   }
@@ -84,7 +85,7 @@ function renderPage({ sources, entry }) {
   component(entry, {}).forEach(n => box.appendChild(n));
   const body = box.innerHTML;
   if (/\{\{/.test(body)) throw new Error('unresolved {{ }} in ' + entry);
-  return { body, helmets: [...new Set(helmets.map(h => h.trim()))], heads: [...new Set(heads)], mounts };
+  return { body, helmets: [...new Set(helmets.map(h => h.trim()))], heads: [...new Set(heads)], mounts, icon: icons[0] };
 }
 
 const EXT = { 'image/jpeg': '.jpg', 'image/png': '.png', 'image/svg+xml': '.svg', 'image/webp': '.webp', 'image/gif': '.gif', 'image/avif': '.avif' };
@@ -105,8 +106,15 @@ try {
   for (const [out, entry] of Object.entries(cfg.pages)) {
     const r = await page.evaluate(renderPage, { sources, entry });
     const css = r.heads.map(h => `<style>\n${fs.readFileSync(path.join(src, h), 'utf8').trim()}\n</style>`).join('\n');
+    // favicon: the entry's <link rel=icon>, its file copied next to the page
+    let icon = '';
+    if (r.icon) {
+      const href = r.icon.match(/href="([^"]+)"/)[1];
+      fs.copyFileSync(path.join(src, href), path.join(client, path.dirname(out), path.basename(href)));
+      icon = r.icon.replace(href, path.basename(href)) + '\n';
+    }
     const mounts = r.mounts.map(c => `{\n${c}\nnew Component({}).componentDidMount();\n}`).join('\n');
-    let html = `<!doctype html>\n<html lang="nl">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex, nofollow">\n<title>${cfg.title}</title>\n${css}\n${r.helmets.join('\n')}\n</head>\n<body>\n${r.body}\n<script>\nclass DCLogic { constructor(p) { this.props = p || {}; } }\n${mounts}\n</script>\n</body>\n</html>\n`;
+    let html = `<!doctype html>\n<html lang="nl">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex, nofollow">\n<title>${cfg.title}</title>\n${icon}${css}\n${r.helmets.join('\n')}\n</head>\n<body>\n${r.body}\n<script>\nclass DCLogic { constructor(p) { this.props = p || {}; } }\n${mounts}\n</script>\n</body>\n</html>\n`;
     const up = '../'.repeat(out.split('/').length - 1);
     const ids = [...new Set([...html.matchAll(/\/_blob\/([0-9a-f]{32})/g)].map(m => m[1]))];
     for (const id of ids) html = html.replaceAll(`/_blob/${id}`, up + 'assets/' + await blob(id, path.join(client, 'assets')));
