@@ -138,8 +138,7 @@ body{margin:0}
 .sc-host{min-width:0}
 ::selection{background:var(--surface-tint);color:var(--ink)}
 /* topbar (46px) scrolt mee weg, alleen de navigatie blijft plakken */
-.at-kop{position:sticky;top:-46px;z-index:50;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
-.at-kop.is-los{box-shadow:0 6px 24px rgba(23,32,41,.08)}
+.at-kop{position:sticky;top:-46px;z-index:50;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
 .at-kop.is-weg{transform:translateY(-100%)}
 @media (prefers-reduced-motion:reduce){.at-kop{transition:none}}
 .at-actie{display:none}
