@@ -244,7 +244,7 @@ body{margin:0}
 .at-merk__keur img{filter:grayscale(1);opacity:.6}
 .at-merk__rij li:hover img{opacity:1;filter:none}
 .at-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-@media (max-width:767px){.at-merk__rij{display:grid;grid-template-columns:repeat(3,1fr);justify-items:center;gap:var(--space-8) var(--space-4)}.at-merk__rij img{transform:scale(.85)}}
+@media (max-width:767px){.at-merk__rij{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));justify-items:center;gap:var(--space-8) var(--space-4)}.at-merk__rij li{min-width:0;max-width:100%}.at-merk__rij img{max-width:100%;object-fit:contain;transform:scale(.85)}}
 @media (prefers-reduced-motion:reduce){.at-merk__rij img{transition:none}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
