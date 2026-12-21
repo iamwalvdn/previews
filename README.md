@@ -1,20 +1,20 @@
 # Previews
 
-Klikbare ontwerpvoorbeelden voor klanten, gepubliceerd met GitHub Pages.
+Klikbare ontwerpvoorbeelden voor klanten, live op https://previews.iamwal.nl (Plesk haalt `main` automatisch binnen via een webhook).
 Eén map per klant; elke pagina is een eigen `index.html` (`/klant/`, `/klant/projecten/`).
 Alle pagina's hebben `noindex` en `robots.txt` sluit zoekmachines uit.
 
 ## Een pagina bijwerken
 
 1. Werk het ontwerp bij in Claude Design.
-2. Zorg dat de `.dc.html`-bestanden van het canvas lokaal staan (bv. de map `ontwerp/` van de klant).
+2. Zorg dat de bestanden uit `project/` van het canvas lokaal staan (`.dc.html` plus de stylesheets). Het script gebruikt Playwright.
 3. Draai:
 
    ```
-   python3 _tools/export.py klant /pad/naar/ontwerp
+   node _tools/export.mjs klant /pad/naar/ontwerp
    ```
 
-4. Commit en push. GitHub Pages staat binnen een minuut live.
+4. Commit en push naar `main`. Plesk zet het meteen live.
 
 ## Een pagina of klant toevoegen
 

@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Air Technologie · Preview</title>
+<style>
+/* Air Technologie — generated from tokens.json */
+:root, [data-theme="light"] {
+  --surface: #ffffff;
+  --surface-alt: #f4f7f9;
+  --surface-tint: #e8f5f9;
+  --surface-dark: #172029;
+  --surface-accent: #3fa9c8;
+  --ink: #172029;
+  --ink-muted: #5b6670;
+  --ink-inverse: #ffffff;
+  --ink-inverse-muted: #a9b4bd;
+  --on-accent: #ffffff;
+  --brand-blue: #3fa9c8;
+  --brand-orange: #f1841b;
+  --brand-orange-hover: #d9700f;
+  --brand-ink: #172029;
+  --link: #3fa9c8;
+  --link-hover: #1a6e88;
+  --border: #dce3e8;
+  --border-strong: #172029;
+  --focus: #1a6e88;
+  --whatsapp: #25d366;
+  --shadow-card: 0 1px 2px rgba(23,32,41,0.06), 0 8px 24px rgba(23,32,41,0.08);
+}
+[data-theme="dark"] {
+  --surface: #172029;
+  --surface-alt: #1f2b36;
+  --surface-tint: #1d3846;
+  --surface-dark: #0f161c;
+  --surface-accent: #3fa9c8;
+  --ink: #f4f7f9;
+  --ink-muted: #a9b4bd;
+  --ink-inverse: #ffffff;
+  --ink-inverse-muted: #a9b4bd;
+  --on-accent: #ffffff;
+  --brand-blue: #3fa9c8;
+  --brand-orange: #f1841b;
+  --brand-orange-hover: #d9700f;
+  --brand-ink: #172029;
+  --link: #3fa9c8;
+  --link-hover: #7cc6dc;
+  --border: #2e3d4a;
+  --border-strong: #f4f7f9;
+  --focus: #3fa9c8;
+  --whatsapp: #25d366;
+  --shadow-card: 0 1px 2px rgba(0,0,0,0.3), 0 8px 24px rgba(0,0,0,0.35);
+}
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-full: 999px;
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+.display { font-family: var(--font-display); font-size: 64px; line-height: 68px; font-weight: 700; letter-spacing: -0.02em; }
+.h1 { font-family: var(--font-display); font-size: 56px; line-height: 62px; font-weight: 700; letter-spacing: -0.02em; }
+.h2 { font-family: var(--font-display); font-size: 40px; line-height: 46px; font-weight: 700; letter-spacing: -0.01em; }
+.h3 { font-family: var(--font-display); font-size: 28px; line-height: 34px; font-weight: 600; }
+.h4 { font-family: var(--font-display); font-size: 22px; line-height: 28px; font-weight: 600; }
+.lead { font-family: var(--font-sans); font-size: 19px; line-height: 30px; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 16px; line-height: 26px; font-weight: 400; }
+.small { font-family: var(--font-sans); font-size: 14px; line-height: 22px; font-weight: 400; }
+.eyebrow { font-family: var(--font-sans); font-size: 13px; line-height: 16px; font-weight: 700; letter-spacing: 0.08em; }
+.button { font-family: var(--font-sans); font-size: 16px; line-height: 20px; font-weight: 600; }
+@media (max-width: 767px) {
+  .display { font-size: 42px; line-height: 46px; }
+  .h1 { font-size: 38px; line-height: 44px; }
+  .h2 { font-size: 30px; line-height: 36px; }
+  .h3 { font-size: 22px; line-height: 28px; }
+  .lead { font-size: 17px; line-height: 28px; }
+}
+</style>
+<style>
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap");
+
+/* Knoppen: .at-btn + één variant. Op een donkere of accentsectie erft de knop de juiste kleuren via .at-section--dark / --accent. */
+.at-btn { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-sans); font-size: 16px; line-height: 20px; font-weight: 600; text-decoration: none; border: 2px solid transparent; border-radius: var(--radius-full); padding: var(--space-3) var(--space-6); cursor: pointer; transition: background-color .15s, color .15s, border-color .15s; }
+.at-btn:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.at-btn--primary { background: var(--brand-orange); color: var(--on-accent); }
+.at-btn--primary:hover { background: var(--brand-orange-hover); }
+.at-btn--secondary { background: transparent; color: var(--brand-blue); border-color: var(--brand-blue); }
+.at-btn--secondary:hover { background: var(--brand-blue); color: var(--on-accent); }
+.at-btn--link { background: none; border: 0; padding: var(--space-1) 0; color: var(--link); text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 2px; }
+.at-btn--link:hover { color: var(--link-hover); }
+.at-btn--link::after { content: "→"; text-decoration: none; display: inline-block; }
+
+/* Secties: licht, alt, tint, donker, accent */
+.at-section { padding: var(--space-12) var(--space-4); font-family: var(--font-sans); color: var(--ink); background: var(--surface); }
+@media (min-width: 768px) { .at-section { padding: var(--space-24) var(--space-8); } }
+.at-section--alt { background: var(--surface-alt); }
+.at-section--tint { background: var(--surface-tint); }
+.at-section--dark { background: var(--surface-dark); color: var(--ink-inverse); --focus: var(--ink-inverse); --link: var(--ink-inverse); --link-hover: var(--ink-inverse-muted); --ink-muted: var(--ink-inverse-muted); }
+.at-section--dark .at-btn--secondary { color: var(--brand-blue); border-color: var(--brand-blue); }
+.at-section--dark .at-btn--secondary:hover { background: var(--brand-blue); color: var(--on-accent); }
+.at-section--accent { background: var(--surface-accent); color: var(--on-accent); --focus: var(--on-accent); --link: var(--on-accent); --link-hover: var(--on-accent); --ink-muted: var(--on-accent); }
+.at-section--accent .at-btn--secondary { color: var(--on-accent); border-color: var(--on-accent); }
+.at-section--accent .at-btn--secondary:hover { background: var(--on-accent); color: var(--surface-accent); }
+.at-eyebrow { text-transform: uppercase; }
+.at-muted { color: var(--ink-muted); }
+
+@media (prefers-reduced-motion: reduce) { .at-btn { transition: none; } }
+</style>
+<style>
+/* Fluid layout (akkoord Wal 21-12): één containerbreedte, meeschalende marges en sectieruimte */
+:root {
+  --container: 1760px;
+  --gutter: clamp(16px, calc(6vw - 54px), 96px);
+  --section-gap: clamp(48px, 6.6vw, 136px);
+}
+@media (min-width: 768px) {
+  .at-section { padding: var(--section-gap) var(--gutter); }
+}
+@media (min-width: 1024px) {
+  .h1 { font-size: clamp(48px, 3.9vw, 72px); line-height: 1.1; }
+}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.sc-host{min-width:0}
+::selection{background:var(--surface-tint);color:var(--ink)}
+/* topbar (46px) scrolt mee weg, alleen de navigatie blijft plakken */
+.at-kop{position:sticky;top:-46px;z-index:50;transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.at-kop.is-los{box-shadow:0 6px 24px rgba(23,32,41,.08)}
+.at-kop.is-weg{transform:translateY(-100%)}
+@media (prefers-reduced-motion:reduce){.at-kop{transition:none}}
+.at-actie{display:none}
+@media (max-width:767px){.at-actie{display:flex;align-items:center;position:sticky;bottom:0;z-index:60;gap:var(--space-2);padding:var(--space-3) var(--space-4) calc(var(--space-3) + env(safe-area-inset-bottom));background:var(--surface);box-shadow:0 -6px 24px rgba(23,32,41,.1)}.at-actie .at-btn{flex:1;justify-content:center;padding:14px 12px;font-size:15px}.at-actie__wa{flex-shrink:0;width:52px;height:52px;border-radius:999px;background:var(--whatsapp);display:inline-flex;align-items:center;justify-content:center}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-header__item{color:var(--ink);text-decoration:none;transition:color .2s}
+.at-header__item:hover,.at-header__item:focus-visible,.at-mega:hover>.at-header__item,.at-mega:focus-within>.at-header__item,.at-mega.is-open>.at-header__item{color:var(--brand-blue)}
+.at-mega>.at-header__item svg{transition:transform .2s}
+.at-mega:hover>.at-header__item svg,.at-mega:focus-within>.at-header__item svg,.at-mega.is-open>.at-header__item svg{transform:rotate(180deg)}
+.at-mega__panel{position:absolute;left:0;right:0;top:100%;z-index:20;padding:0 var(--gutter);display:none}
+.at-mega:hover .at-mega__panel,.at-mega:focus-within .at-mega__panel,.at-mega.is-open .at-mega__panel{display:block;animation:at-mega-in .2s ease-out}
+@keyframes at-mega-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.at-mega__panel{animation:none !important}}
+.at-mega__inner{max-width:var(--container);margin:0 auto;background:var(--surface);border-radius:var(--radius-lg);box-shadow:var(--shadow-card);padding:var(--space-8);display:grid;grid-template-columns:1fr 1fr 1.1fr;gap:var(--space-8);font-weight:400}
+.at-mega__kaart{background:var(--surface-alt);border-radius:var(--radius-md);padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-4)}
+.at-mega__kop{display:flex;align-items:center;gap:var(--space-4);color:var(--ink);text-decoration:none}
+.at-mega__kop img{width:72px;height:72px;object-fit:contain;background:var(--surface);border-radius:var(--radius-md);padding:var(--space-2);box-sizing:border-box}
+.at-mega__kop:hover .at-mega__titel{color:var(--brand-blue)}
+.at-mega__lijst{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.at-mega__lijst a{display:block;padding:var(--space-2) 0;color:var(--ink);text-decoration:none;transition:color .2s}
+.at-mega__lijst a:hover{color:var(--brand-blue)}
+.at-mega__sub{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--space-4)}
+.at-t{grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.7fr) !important;grid-template-rows:340px auto;gap:var(--space-6) var(--space-8) !important}
+.at-t__beeld{position:relative;display:block;height:100%;border-radius:var(--radius-md);overflow:hidden;color:#fff;text-decoration:none;background:var(--surface-alt)}
+.at-t__beeld.is-donker{background:var(--surface-dark)}
+.at-t__beeld img{position:absolute;inset:0;width:100%;height:100%;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.at-t__beeld:hover img{transform:scale(1.04)}
+.at-t__beeld::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(15,22,28,0) 45%,rgba(15,22,28,.75) 100%)}
+.at-t__label{position:absolute;left:var(--space-6);bottom:var(--space-5,20px);z-index:1;display:flex;flex-direction:column;gap:2px}
+.at-t__grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-template-rows:1fr 1fr;gap:var(--space-6) var(--space-5,20px);grid-row:1;grid-column:3;min-height:0}
+.at-t__alles{grid-column:1 / -1;grid-row:2;justify-self:end}
+.at-t__grid li{display:flex;min-height:0}
+.at-t__naam{hyphens:auto}
+.at-t__tegel{flex:1;min-height:0;display:flex;flex-direction:column;gap:var(--space-2);color:var(--ink);text-decoration:none;font-weight:600;font-size:14px}
+.at-t__foto{display:block;flex:1;min-height:0;border-radius:var(--radius-md);overflow:hidden;background:var(--surface-alt)}
+.at-t__foto img{width:100%;height:100%;display:block;box-sizing:border-box;mix-blend-mode:multiply;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.at-t__tegel:hover img{transform:scale(1.05)}
+.at-t__tegel:hover .at-t__naam{color:var(--brand-blue)}
+.at-t__naam{transition:color .2s}
+.at-topbar a{color:var(--ink-inverse);text-decoration:none}
+.at-topbar a:hover,.at-topbar a.at-topbar__reviews{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px}
+.at-header__burger{display:none}
+@media (max-width:1100px){.at-header__nav,.at-topbar__mail{display:none !important}.at-header__burger{display:inline-flex}}
+@media (max-width:640px){.at-header__cta,.at-topbar__google,.at-topbar__lang{display:none !important}}
+.at-topbar__kort{display:none}
+@media (max-width:640px){.at-topbar__kort{display:inline}.at-topbar a{white-space:nowrap}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-hero__photo{animation:at-hero-zoom 1.2s cubic-bezier(.2,.7,.2,1) both}
+.at-hero__copy>*{animation:at-hero-in .7s cubic-bezier(.2,.7,.2,1) both}
+.at-hero__copy>*:nth-child(2){animation-delay:.08s}.at-hero__copy>*:nth-child(3){animation-delay:.16s}
+@keyframes at-hero-zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
+@keyframes at-hero-in{from{transform:translateY(12px)}to{transform:none}}
+.at-hero__balk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-2)}
+@media (min-width:1024px){.at-hero__balk{grid-template-columns:repeat(4,minmax(0,1fr))}.at-hero__vak+.at-hero__vak{border-left:1px solid var(--border)}}
+.at-hero__vak{transition:background-color .2s}.at-hero__vak:hover{background:var(--surface-alt)}
+.at-hero__vak:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+@media (max-width:767px){.at-hero__badge{display:none !important}.at-hero__card{min-height:720px !important}.at-hero__photo{object-position:70% 50% !important}.at-hero__copy{padding:240px var(--space-6) 88px !important}.at-hero__balk{grid-template-columns:1fr !important;margin:-56px var(--space-4) 0 !important;gap:0 !important;padding:var(--space-2) !important}.at-hero__vak{gap:var(--space-3) !important;padding:var(--space-2) var(--space-3) !important}.at-hero__vak+.at-hero__vak{border-top:1px solid var(--border)}.at-hero__vak>span:first-child{width:52px !important;height:52px !important}.at-hero__vak>span:first-child img{max-width:42px !important;max-height:42px !important}.at-hero__vak .h4{font-size:16px;line-height:22px}.at-hero__shade{background:linear-gradient(180deg,rgba(15,22,28,0) 0%,rgba(15,22,28,0) 22%,rgba(15,22,28,.7) 45%,#0f161c 80%) !important}}
+@media (prefers-reduced-motion:reduce){.at-hero__photo,.at-hero__copy>*{animation:none}.at-hero__vak{transition:none}}
+.at-hero__btn2{transition:background .2s,color .2s}
+.at-hero__btn2:hover,.at-hero__btn2:focus-visible{background:#ffffff !important;color:var(--ink) !important}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-airco__grid{display:grid;grid-template-columns:1fr;gap:var(--space-8)}
+@media (min-width:768px){.at-airco__grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (min-width:1024px){.at-airco__grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.at-airco__grid>li:nth-child(n+4){display:none !important}
+@media (min-width:1680px){.at-airco__grid{grid-template-columns:repeat(4,minmax(0,1fr))}.at-airco__grid>li:nth-child(4){display:flex !important}}
+.at-airco__kaart{transition:box-shadow .25s,transform .25s}
+.at-airco__kaart:hover{box-shadow:var(--shadow-card);transform:translateY(-4px)}
+.at-airco__foto img{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.at-airco__kaart:hover .at-airco__foto img{transform:scale(1.04)}
+@media (max-width:767px){.at-airco__grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin:0 -16px;padding:0 16px 8px;gap:var(--space-4);scroll-padding-left:16px}.at-airco__grid::-webkit-scrollbar{display:none}.at-airco__grid>li{flex:0 0 80%;scroll-snap-align:start}.at-airco__grid>li:nth-child(4){display:flex !important}.at-airco__foto{height:150px !important}}
+@media (max-width:767px){.at-airco__kop{flex-direction:column;align-items:flex-start !important}.at-airco__kaart{padding:var(--space-6) !important}}
+@media (prefers-reduced-motion:reduce){.at-airco__kaart,.at-airco__foto img{transition:none}.at-airco__kaart:hover{transform:none}.at-airco__kaart:hover .at-airco__foto img{transform:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-wp__grid{display:grid;grid-template-columns:1fr;gap:var(--space-8)}
+@media (min-width:1024px){.at-wp__grid{grid-template-columns:minmax(0,2fr) minmax(0,1fr)}}
+.at-wp__foto img{transition:transform .5s cubic-bezier(.2,.7,.2,1)}
+.at-wp__uitgelicht:hover .at-wp__foto img{transform:scale(1.04)}
+.at-wp__btn-wit:hover{background:#ffffff !important;color:var(--surface-dark) !important}
+@media (max-width:767px){.at-wp__uitleg,.at-wp__uitgelicht{padding:var(--space-8) var(--space-6) !important;min-height:0 !important}}
+@media (prefers-reduced-motion:reduce){.at-wp__foto img{transition:none}.at-wp__uitgelicht:hover .at-wp__foto img{transform:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-merk__rij{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--space-8) 64px}
+@media (min-width:1024px){.at-merk__rij{flex-wrap:nowrap}}
+.at-merk__rij img{display:block;width:auto;transition:opacity .25s,filter .25s}
+.at-merk__merk img{opacity:.35}
+.at-merk__keur img{filter:grayscale(1);opacity:.6}
+.at-merk__rij li:hover img{opacity:1;filter:none}
+.at-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:767px){.at-merk__rij{display:grid;grid-template-columns:repeat(3,1fr);justify-items:center;gap:var(--space-8) var(--space-4)}.at-merk__rij img{transform:scale(.85)}}
+@media (prefers-reduced-motion:reduce){.at-merk__rij img{transition:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-gar__kaart{display:grid;grid-template-columns:1fr}
+@media (min-width:1024px){.at-gar__kaart{grid-template-columns:minmax(0,5fr) minmax(0,7fr)}}
+.at-gar__btn{transition:transform .2s,box-shadow .2s}
+.at-gar__btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(23,32,41,.18)}
+.at-gar__btn:focus-visible{outline:2px solid #ffffff;outline-offset:3px}
+@media (max-width:1023px){.at-gar__foto{height:380px !important;order:2}.at-gar__foto img{height:440px !important;left:50% !important;transform:translateX(-50%)}.at-gar__tekst{padding:var(--space-12) var(--space-6) 88px !important}}
+@media (max-width:767px){#laagsteprijsgarantie{padding-top:var(--section-gap) !important}.at-gar__btn{font-size:16px !important;padding-right:20px !important}}
+@media (prefers-reduced-motion:reduce){.at-gar__btn{transition:none}.at-gar__btn:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-opl2__grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-6)}
+@media (min-width:1024px){.at-opl2__grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--space-8)}}
+.at-opl2__tegel{display:flex;flex-direction:column;gap:var(--space-4);color:var(--ink);text-decoration:none}
+.at-opl2__foto{aspect-ratio:4/3;border-radius:var(--radius-lg);overflow:hidden;background:var(--surface-alt);display:flex;align-items:center;justify-content:center}
+.at-opl2__foto img{width:100%;height:100%;display:block;transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.at-opl2__naam{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);font-family:var(--font-display);font-weight:600;font-size:22px;line-height:28px}
+.at-opl2__naam svg{flex-shrink:0;transition:transform .2s}
+.at-opl2__tegel:hover .at-opl2__foto img{transform:scale(1.05)}
+.at-opl2__tegel:hover .at-opl2__naam svg{transform:translateX(4px)}
+.at-opl2__tegel:focus-visible{outline:2px solid var(--focus);outline-offset:4px;border-radius:var(--radius-lg)}
+@media (max-width:767px){.at-opl2__kop{flex-direction:column;align-items:flex-start !important}.at-opl2__naam{font-size:17px;line-height:24px}}
+@media (prefers-reduced-motion:reduce){.at-opl2__foto img,.at-opl2__naam svg{transition:none}.at-opl2__tegel:hover .at-opl2__foto img,.at-opl2__tegel:hover .at-opl2__naam svg{transform:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-rev__track{display:flex;gap:var(--space-6);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:0 var(--gutter) var(--space-2) max(var(--gutter), calc((100% - var(--container)) / 2));scroll-padding-left:max(var(--gutter), calc((100% - var(--container)) / 2))}
+.at-rev__track::-webkit-scrollbar{display:none}
+.at-rev__kaart{flex:0 0 400px;scroll-snap-align:start}
+.at-rev__pijl{width:56px;height:56px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background-color .2s,color .2s}
+.at-rev__pijl:hover{background:var(--ink);color:#fff}
+.at-rev__pijl:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+@media (max-width:767px){.at-rev__kaart{flex-basis:84%;padding:var(--space-6) !important}.at-rev__pijlen{display:none !important}.at-rev__track{padding-left:var(--space-4);scroll-padding-left:var(--space-4)}}
+@media (prefers-reduced-motion:reduce){.at-rev__pijl{transition:none}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.at-ft__kolommen{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-12) var(--space-8)}
+@media (min-width:1024px){.at-ft__kolommen{grid-template-columns:minmax(0,3fr) repeat(3,minmax(0,2fr)) minmax(0,3fr)}}
+.at-ft__kolommen a{color:var(--ink-inverse);text-decoration:none;opacity:.75}
+.at-ft__kolommen a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.at-ft__onder a{color:var(--ink-inverse);text-decoration:none}
+.at-ft__onder a:hover{text-decoration:underline;text-underline-offset:4px}
+.at-ft a:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.at-ft__bel{color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px}
+@media (max-width:767px){.at-ft__merk{grid-column:1 / -1}.at-ft__kolommen a[href^=mailto]{overflow-wrap:anywhere}}
+.at-ft__f{position:relative;overflow:hidden;min-height:clamp(480px,32vw,640px);display:flex;align-items:center}
+@media (max-width:767px){.at-ft__f{min-height:560px;align-items:flex-end}.at-ft__shade{background:linear-gradient(180deg,rgba(15,22,28,0) 0%,rgba(15,22,28,.55) 40%,rgba(15,22,28,.92) 70%) !important}}
+</style>
+</head>
+<body>
+
+
+<div style="font-family: var(--font-sans); color: var(--ink); background: var(--surface);">
+  
+    <div class="at-kop" id="at-kop">
+      
+
+<header class="at-header" style="position: relative; font-family: var(--font-sans); color: var(--ink); background: var(--surface);">
+  <div class="at-topbar" style="background: var(--surface-dark); color: var(--ink-inverse);">
+    <div class="small" style="max-width: calc(var(--container) + 2 * var(--gutter)); box-sizing: border-box; margin: 0 auto; padding: 0 var(--gutter); height: 46px; display: flex; align-items: center; gap: var(--space-8);">
+      <a href="tel:+31161781369" style="display: inline-flex; gap: var(--space-2); align-items: center; font-weight: 600;"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="#f1841b" stroke-width="2" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"></path></svg>0161 781 369</a>
+      <a class="at-topbar__mail" href="mailto:info@airtechnologie.nl" style="display: inline-flex; gap: var(--space-2); align-items: center;"><svg width="18" height="18" viewbox="0 0 24 24" fill="none" stroke="#f1841b" stroke-width="2" aria-hidden="true"><path d="M3 5h18v14H3z"></path><path d="M3 6l9 7 9-7"></path></svg>info@airtechnologie.nl</a>
+      <div style="margin-left: auto; display: inline-flex; gap: var(--space-4); align-items: center;">
+        <span class="at-topbar__google" role="img" aria-label="5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="16" height="16" viewbox="0 0 24 24" aria-hidden="true"><path fill="#f1841b" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"></path></svg>
+          <svg width="16" height="16" viewbox="0 0 24 24" aria-hidden="true"><path fill="#f1841b" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"></path></svg>
+          <svg width="16" height="16" viewbox="0 0 24 24" aria-hidden="true"><path fill="#f1841b" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"></path></svg>
+          <svg width="16" height="16" viewbox="0 0 24 24" aria-hidden="true"><path fill="#f1841b" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"></path></svg>
+          <svg width="16" height="16" viewbox="0 0 24 24" aria-hidden="true"><path fill="#f1841b" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z"></path></svg>
+        </span>
+        <span style="white-space: nowrap;"><strong style="font-weight: 600;">4,9</strong><span class="at-topbar__lang"> op basis van</span><span class="at-topbar__kort"> ·</span> <a class="at-topbar__reviews" href="#reviews">30 Google-reviews</a></span>
+      </div>
+    </div>
+  </div>
+  <div style="max-width: calc(var(--container) + 2 * var(--gutter)); box-sizing: border-box; margin: 0 auto; padding: 0 var(--gutter); height: 100px; display: flex; align-items: center; gap: var(--space-8);">
+    <a href="Home.dc.html" aria-label="Air Technologie, naar de homepage" style="display: inline-flex; flex-shrink: 0;"><img src="assets/2b6be18829c92d22e3efa822cc5e0714.svg" alt="Air Technologie" style="height: 48px; width: auto; display: block;"></a>
+    <nav class="at-header__nav" aria-label="Hoofdmenu" style="display: flex; gap: var(--space-8); align-items: center; margin-left: auto; font-weight: 600;">
+      <div class="at-mega " style="height: 100px; display: flex; align-items: center;">
+        <a class="at-header__item" href="/assortiment" aria-haspopup="true" style="display: inline-flex; gap: var(--space-1); align-items: center; height: 100%;">Assortiment<svg width="16" height="16" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M6 9l6 6 6-6"></path></svg></a>
+        <div class="at-mega__panel">
+          <div class="at-mega__inner at-t">
+            
+              <a class="at-t__beeld " href="/airco">
+                <img src="assets/3f4bc5a2721413138318e3cb8fd40483.jpg" alt="" style="object-fit: cover; object-position: 70% 30%;">
+                <span class="at-t__label"><span class="h3" style="color: inherit;">Airco's</span><span class="small" style="opacity: .85;">24 modellen</span></span>
+              </a>
+            
+              <a class="at-t__beeld is-donker" href="/warmtepompen">
+                <img src="assets/ef4894b6114bc6bcefd06971437bb49d.png" alt="" style="object-fit: contain; object-position: 50% 35%;">
+                <span class="at-t__label"><span class="h3" style="color: inherit;">Warmtepompen</span><span class="small" style="opacity: .85;">7 modellen</span></span>
+              </a>
+            
+            <ul class="at-t__grid" aria-label="Meer oplossingen">
+              
+                <li><a class="at-t__tegel" href="/cv-ketels"><span class="at-t__foto"><img src="assets/21cddbde6f1a27a79a82246f75babe65.jpg" alt="" style="object-fit: cover; padding: 0;"></span><span class="at-t__naam">Cv-ketels</span></a></li>
+              
+                <li><a class="at-t__tegel" href="/vloerverwarming"><span class="at-t__foto"><img src="assets/fb017f9bc45c028b6c9ae276400c85b7.jpg" alt="" style="object-fit: cover; padding: 0;"></span><span class="at-t__naam">Vloerverwarming</span></a></li>
+              
+                <li><a class="at-t__tegel" href="/warmtepompboilers"><span class="at-t__foto"><img src="assets/498edd4275c18b3fd3229aaa95c05988.jpg" alt="" style="object-fit: cover; padding: 0;"></span><span class="at-t__naam">Warmtepompboilers</span></a></li>
+              
+                <li><a class="at-t__tegel" href="/waterontharders"><span class="at-t__foto"><img src="assets/bf251ade1facaefec24cb00ede9aa404.jpg" alt="" style="object-fit: cover; padding: 0;"></span><span class="at-t__naam">Waterontharders</span></a></li>
+              
+                <li><a class="at-t__tegel" href="/laadpalen"><span class="at-t__foto"><img src="assets/b6cde0eb515ead85ff8cb64a8633c22d.jpg" alt="" style="object-fit: cover; padding: 0;"></span><span class="at-t__naam">Laadpalen</span></a></li>
+              
+                <li><a class="at-t__tegel" href="/airco/onzichtbaar"><span class="at-t__foto"><img src="assets/648ade5d41b2499f63ab00f35ab800bb.jpg" alt="" style="object-fit: cover; padding: 0;"></span><span class="at-t__naam">Onzichtbare airco</span></a></li>
+              
+                <li><a class="at-t__tegel" href="/omkastingen"><span class="at-t__foto"><img src="assets/5e09466875c5dfa4ffc18c87eb689ad1.jpg" alt="" style="object-fit: cover; padding: 0;"></span><span class="at-t__naam">Omkastingen</span></a></li>
+              
+                <li><a class="at-t__tegel" href="/noodstroom"><span class="at-t__foto"><img src="assets/bc8c8797d7c22b173425100976a98a72.jpg" alt="" style="object-fit: contain; padding: 16px;"></span><span class="at-t__naam">Noodstroom</span></a></li>
+              
+            </ul>
+            <a class="at-btn at-btn--link at-t__alles" href="/assortiment">Bekijk het hele assortiment</a>
+          </div>
+        </div>
+      </div>
+      <a class="at-header__item" href="#subsidie">Subsidie</a>
+      <a class="at-header__item" href="#onderhoud">Onderhoud</a>
+      <a class="at-header__item" href="#zakelijk">Zakelijk</a>
+      <a class="at-header__item" href="#over-ons">Over ons</a>
+      <a class="at-header__item" href="#contact">Contact</a>
+    </nav>
+    <a class="at-btn at-btn--primary at-header__cta" href="#adviesgesprek" style="flex-shrink: 0; padding: 16px 28px;">Plan een adviesgesprek</a>
+    <button class="at-header__burger" type="button" aria-label="Menu openen" style="margin-left: auto; width: 48px; height: 48px; align-items: center; justify-content: center; background: none; border: 2px solid var(--border); border-radius: var(--radius-full); color: var(--ink); cursor: pointer;"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></button>
+  </div>
+</header>
+
+    </div>
+  
+  <main>
+    
+      
+
+<section class="at-hero" style="font-family: var(--font-sans); color: var(--ink); background: var(--surface); padding: var(--space-6) 0 var(--space-12);">
+  <div style="max-width: calc(var(--container) + 2 * var(--gutter)); box-sizing: border-box; margin: 0 auto; padding: 0 var(--gutter); display: flex; flex-direction: column; gap: var(--space-6);">
+    <div class="at-hero__card at-section--dark" style="position: relative; overflow: hidden; border-radius: var(--radius-lg); min-height: 600px; display: flex; align-items: flex-end; background: var(--surface-dark);">
+      <img class="at-hero__photo" src="assets/3f4bc5a2721413138318e3cb8fd40483.jpg" alt="Lichte woonkamer met een airco boven de bank" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%;">
+      <div class="at-hero__shade" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,22,28,0.62) 0%, rgba(15,22,28,0.38) 38%, rgba(15,22,28,0.06) 66%, rgba(15,22,28,0) 100%), linear-gradient(0deg, rgba(15,22,28,0.22) 0%, rgba(15,22,28,0) 40%);"></div>
+      <div class="at-hero__copy" style="position: relative; box-sizing: border-box; width: 100%; max-width: 760px; padding: var(--space-16) var(--space-16) 128px; display: flex; flex-direction: column; gap: var(--space-8); color: var(--ink-inverse);">
+        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+          <h1 class="display" style="margin: 0; font-size: clamp(42px, 5.4vw, 80px); line-height: 1.02; text-wrap: balance; color: var(--ink-inverse); max-width: 9em;">Van advies tot onderhoud</h1>
+          <p class="lead" style="margin: 0; max-width: 32em; color: var(--ink-inverse);">Airco en warmtepomp in Brabant, geplaatst door onze eigen monteurs uit Rijen. Binnen 2 weken, voor een vaste prijs inclusief installatie en btw.</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; gap: var(--space-4);">
+          <a class="at-btn at-btn--primary" href="#adviesgesprek" style="padding: 16px 28px;">Plan een adviesgesprek</a>
+          <a class="at-btn at-btn--secondary at-hero__btn2" href="#assortiment" style="padding: 16px 28px; color: #ffffff; border-color: #ffffff; background: transparent;">Bekijk assortiment</a>
+        </div>
+
+      </div>
+      <a class="at-hero__badge" href="https://wa.me/31683969302" aria-label="Laagsteprijsgarantie: stuur uw offerte via WhatsApp" style="position: absolute; top: 230px; right: 6%; width: 232px; height: 232px; border-radius: var(--radius-full); background: var(--surface); color: var(--ink); text-decoration: none; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 2px; box-shadow: var(--shadow-card);">
+        <span style="font-family: var(--font-display); font-weight: 600; font-size: 19px; line-height: 1.15;">Laagsteprijs-<br>garantie</span>
+        <span style="font-family: var(--font-display); font-weight: 700; font-size: 54px; line-height: 1; letter-spacing: -0.02em; margin-top: 6px;">+€100</span>
+        <span class="small" style="color: #5b6670; max-width: 150px; line-height: 18px;">extra korting op uw airco</span>
+      </a>
+    </div>
+          <nav class="at-hero__balk" aria-label="Wat zoekt u?" style="position: relative; z-index: 2; margin: calc(-1 * var(--space-6) - 56px) var(--space-12) 0; background: var(--surface); border-radius: var(--radius-lg); box-shadow: var(--shadow-card); padding: var(--space-3);">
+        
+          <a class="at-hero__vak" href="#airco" style="display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); text-decoration: none; color: var(--ink);">
+            <span style="flex-shrink: 0; width: 72px; height: 72px; border-radius: var(--radius-md); background: var(--surface-alt); display: flex; align-items: center; justify-content: center;"><img src="assets/30bc5e228c99e4b14c2feb1ba1bb4c17.jpg" alt="" style="max-width: 60px; max-height: 60px; object-fit: contain; mix-blend-mode: multiply; display: block;"></span>
+            <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+              <span class="h4">Airco</span>
+              <span class="small" style="color: var(--ink-muted);">24 modellen</span>
+            </span>
+          </a>
+        
+          <a class="at-hero__vak" href="#warmtepomp" style="display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); text-decoration: none; color: var(--ink);">
+            <span style="flex-shrink: 0; width: 72px; height: 72px; border-radius: var(--radius-md); background: var(--surface-alt); display: flex; align-items: center; justify-content: center;"><img src="assets/15c68953ced258c5c5ce36d98086e941.jpg" alt="" style="max-width: 60px; max-height: 60px; object-fit: contain; mix-blend-mode: multiply; display: block;"></span>
+            <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+              <span class="h4">Warmtepomp</span>
+              <span class="small" style="color: var(--ink-muted);">7 modellen</span>
+            </span>
+          </a>
+        
+          <a class="at-hero__vak" href="#cv-ketel" style="display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); text-decoration: none; color: var(--ink);">
+            <span style="flex-shrink: 0; width: 72px; height: 72px; border-radius: var(--radius-md); background: var(--surface-alt); display: flex; align-items: center; justify-content: center;"><img src="assets/2ca4f652f6048bf760b9ad88bb54ffbc.jpg" alt="" style="max-width: 60px; max-height: 60px; object-fit: contain; mix-blend-mode: multiply; display: block;"></span>
+            <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+              <span class="h4">Cv-ketel</span>
+              <span class="small" style="color: var(--ink-muted);">5 modellen</span>
+            </span>
+          </a>
+        
+          <a class="at-hero__vak" href="#warm-water" style="display: flex; align-items: center; gap: var(--space-4); padding: var(--space-3) var(--space-4); border-radius: var(--radius-md); text-decoration: none; color: var(--ink);">
+            <span style="flex-shrink: 0; width: 72px; height: 72px; border-radius: var(--radius-md); background: var(--surface-alt); display: flex; align-items: center; justify-content: center;"><img src="assets/32dc9e5c454a7b9146aec83501f035b9.jpg" alt="" style="max-width: 60px; max-height: 60px; object-fit: contain; mix-blend-mode: multiply; display: block;"></span>
+            <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+              <span class="h4">Warm water</span>
+              <span class="small" style="color: var(--ink-muted);">Warmtepomp- en zonneboiler</span>
+            </span>
+          </a>
+        
+      </nav>
+  </div>
+</section>
+
+    
+    
+      
+
+<section class="at-section" id="airco" aria-labelledby="airco-titel">
+  <div style="max-width: var(--container); margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-12);">
+    <div class="at-airco__kop" style="display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-6);">
+      <div style="display: flex; flex-direction: column; gap: var(--space-3); max-width: 820px;">
+        <h2 id="airco-titel" class="h1" style="margin: 0; text-wrap: balance;">Airco's met een vaste prijs</h2>
+        <p class="lead" style="margin: 0; color: var(--ink-muted);">De prijs die u ziet is wat u betaalt, inclusief installatie en btw. Binnen 2 weken geplaatst.</p>
+      </div>
+      <a class="at-btn at-btn--link" href="/airco" style="flex-shrink: 0;">Bekijk alle airco's</a>
+    </div>
+    <ul class="at-airco__grid" style="list-style: none; margin: 0; padding: 0;">
+      
+        <li class="at-airco__kaart" style="background: var(--surface-alt); border-radius: var(--radius-lg); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-6);">
+          <div class="at-airco__foto" style="height: 220px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <img src="assets/e929e2ce5f2836cb37894fc2af05bbf2.png" alt="LG Dual Inverter 3,5 kW" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; mix-blend-mode: multiply;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+            <h3 class="h3" style="margin: 0;">LG Dual Inverter 3,5 kW</h3>
+            <p class="body" style="margin: 0; color: var(--ink-muted);">Single split · geschikt tot 120 m³</p>
+          </div>
+          <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); margin-top: auto; padding-top: var(--space-6); border-top: 1px solid var(--border);">
+            <p style="margin: 0; display: flex; flex-direction: column;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.05; letter-spacing: -0.01em;">€ 1.749</span>
+              <span class="small" style="color: var(--ink-muted);">incl. installatie en btw</span>
+            </p>
+            <a class="at-btn at-btn--secondary" href="/airco/lg-dual-inverter-3-5-kw" aria-label="Bekijk de LG Dual Inverter 3,5 kW">Bekijk</a>
+          </div>
+        </li>
+      
+        <li class="at-airco__kaart" style="background: var(--surface-alt); border-radius: var(--radius-lg); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-6);">
+          <div class="at-airco__foto" style="height: 220px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <img src="assets/8972572fed8d5c88439758c206b6c845.png" alt="Daikin Perfera 3,5 kW" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; mix-blend-mode: multiply;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+            <h3 class="h3" style="margin: 0;">Daikin Perfera 3,5 kW</h3>
+            <p class="body" style="margin: 0; color: var(--ink-muted);">Single split · geschikt tot 120 m³</p>
+          </div>
+          <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); margin-top: auto; padding-top: var(--space-6); border-top: 1px solid var(--border);">
+            <p style="margin: 0; display: flex; flex-direction: column;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.05; letter-spacing: -0.01em;">€ 2.769</span>
+              <span class="small" style="color: var(--ink-muted);">incl. installatie en btw</span>
+            </p>
+            <a class="at-btn at-btn--secondary" href="/airco/daikin-perfera-3-5-kw" aria-label="Bekijk de Daikin Perfera 3,5 kW">Bekijk</a>
+          </div>
+        </li>
+      
+        <li class="at-airco__kaart" style="background: var(--surface-alt); border-radius: var(--radius-lg); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-6);">
+          <div class="at-airco__foto" style="height: 220px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <img src="assets/c62f9148b37b31eff47de590886f4faf.png" alt="LG Artcool Black Mirror 3,5 kW" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; mix-blend-mode: multiply;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+            <h3 class="h3" style="margin: 0;">LG Artcool Black Mirror 3,5 kW</h3>
+            <p class="body" style="margin: 0; color: var(--ink-muted);">Single split · designmodel in spiegelzwart</p>
+          </div>
+          <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); margin-top: auto; padding-top: var(--space-6); border-top: 1px solid var(--border);">
+            <p style="margin: 0; display: flex; flex-direction: column;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.05; letter-spacing: -0.01em;">€ 2.410</span>
+              <span class="small" style="color: var(--ink-muted);">incl. installatie en btw</span>
+            </p>
+            <a class="at-btn at-btn--secondary" href="/airco/lg-artcool-black-mirror-3-5-kw" aria-label="Bekijk de LG Artcool Black Mirror 3,5 kW">Bekijk</a>
+          </div>
+        </li>
+      
+        <li class="at-airco__kaart" style="background: var(--surface-alt); border-radius: var(--radius-lg); padding: var(--space-8); display: flex; flex-direction: column; gap: var(--space-6);">
+          <div class="at-airco__foto" style="height: 220px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+            <img src="assets/fc5d7ca7ae9ea7b04d5f8e62731c3e18.jpg" alt="Mitsubishi Electric HR 3,5 kW" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; mix-blend-mode: multiply;">
+          </div>
+          <div style="display: flex; flex-direction: column; gap: var(--space-2);">
+            <h3 class="h3" style="margin: 0;">Mitsubishi Electric HR 3,5 kW</h3>
+            <p class="body" style="margin: 0; color: var(--ink-muted);">Single split · fluisterstil vanaf 22 dB(A)</p>
+          </div>
+          <div style="display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-4); margin-top: auto; padding-top: var(--space-6); border-top: 1px solid var(--border);">
+            <p style="margin: 0; display: flex; flex-direction: column;">
+              <span style="font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.05; letter-spacing: -0.01em;">€ 1.765</span>
+              <span class="small" style="color: var(--ink-muted);">incl. installatie en btw</span>
+            </p>
+            <a class="at-btn at-btn--secondary" href="/airco/mitsubishi-electric-hr-3-5-kw" aria-label="Bekijk de Mitsubishi Electric HR 3,5 kW">Bekijk</a>
+          </div>
+        </li>
+      
+    </ul>
+  </div>
+</section>
+
+    
+    
+      
+
+<section class="at-section" id="warmtepomp" aria-labelledby="wp-titel">
+  <div class="at-wp__grid" style="max-width: var(--container); margin: 0 auto;">
+    <div class="at-wp__uitleg" style="background: var(--surface-alt); border-radius: var(--radius-lg); padding: var(--space-16); min-height: 600px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-12);">
+      <div style="display: flex; flex-direction: column; gap: var(--space-6);">
+        <h2 id="wp-titel" class="h1" style="margin: 0; text-wrap: balance; max-width: 16em;">Een warmtepomp die past bij uw huis</h2>
+        <p class="lead" style="margin: 0; color: var(--ink-muted); max-width: 30em;">Met een hybride warmtepomp verbruikt u tot 70% minder gas en blijft uw cv-ketel voor de koudste dagen. Liever helemaal van het gas af? Dan kiest u all-electric. Wij helpen u kiezen.</p>
+        <ul style="list-style: none; margin: var(--space-2) 0 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3);">
+          
+            <li style="display: flex; align-items: center; gap: var(--space-3); font-weight: 600;">
+              <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="var(--brand-orange)" stroke-width="2" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+              Wij vragen de ISDE-subsidie voor u aan
+            </li>
+          
+            <li style="display: flex; align-items: center; gap: var(--space-3); font-weight: 600;">
+              <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="var(--brand-orange)" stroke-width="2" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+              Binnen 2 weken geplaatst door onze eigen monteurs
+            </li>
+          
+            <li style="display: flex; align-items: center; gap: var(--space-3); font-weight: 600;">
+              <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="var(--brand-orange)" stroke-width="2" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+              Ervaring met Remeha, Intergas en Daikin
+            </li>
+          
+        </ul>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6);">
+        <a class="at-btn at-btn--primary" href="/warmtepompen/keuzehulp" style="padding: 16px 28px;">Doe de keuzehulp</a>
+        <a class="at-btn at-btn--link" href="#adviesgesprek">Plan een adviesgesprek</a>
+      </div>
+    </div>
+    <article class="at-wp__uitgelicht at-section--dark" style="background: var(--surface-dark); color: var(--ink-inverse); border-radius: var(--radius-lg); padding: var(--space-12); min-height: 600px; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: var(--space-8); overflow: hidden;">
+      <div class="at-wp__foto" style="flex: 1; min-height: 260px; display: flex; align-items: center; justify-content: center;">
+        <img src="assets/ef4894b6114bc6bcefd06971437bb49d.png" alt="Intergas Xtend 5 kW" style="width: 100%; max-width: 440px; height: auto; display: block;">
+      </div>
+      <div style="display: flex; flex-direction: column; gap: var(--space-6);">
+        <h3 class="h3" style="margin: 0;">Intergas Xtend 5 kW</h3>
+        <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: var(--space-4);">
+          <p style="margin: 0; display: flex; flex-direction: column;">
+            <span style="font-family: var(--font-display); font-weight: 700; font-size: 34px; line-height: 1.05; letter-spacing: -0.01em;">€ 6.160</span>
+            <span class="small" style="color: var(--ink-inverse-muted);">incl. installatie en btw · € 1.925 subsidie</span>
+          </p>
+          <a class="at-btn at-btn--secondary at-wp__btn-wit" href="/warmtepomp/intergas-xtend-5-kw" style="padding: 16px 28px; color: #ffffff; border-color: #ffffff; background: transparent;">Bekijk deze warmtepomp</a>
+        </div>
+      </div>
+    </article>
+  </div>
+</section>
+
+    
+    
+      
+
+<section class="at-section" id="merken" style="padding-top: 0; padding-bottom: 0;" aria-labelledby="merk-titel">
+  <h2 id="merk-titel" class="at-sr">Merken waarmee wij werken</h2>
+  <div style="max-width: 1120px; margin: 0 auto; padding: 0; display: flex; flex-direction: column; gap: var(--space-10, 40px);">
+    <ul class="at-merk__rij at-merk__merk" aria-label="Merken">
+      
+        <li><img src="assets/9bd8c89f035f5f80b34e0167de6b6015.png" alt="Daikin" style="height: 22px;"></li>
+      
+        <li><img src="assets/3412521364ef94ab439f622019bc669a.png" alt="Mitsubishi Electric" style="height: 32px;"></li>
+      
+        <li><img src="assets/192e66682a0c44c612531fe9c73141e9.svg" alt="LG" style="height: 24px;"></li>
+      
+        <li><img src="assets/0f18a2fdb340fab8ac23879c8aabc6b6.png" alt="Remeha" style="height: 26px;"></li>
+      
+        <li><img src="assets/32d45a4003a56ac56f0f6c49e967c06d.png" alt="Weheat" style="height: 22px;"></li>
+      
+        <li><img src="assets/8486e4bcaabceb22754be841b05c2baf.png" alt="AUX" style="height: 21px;"></li>
+      
+    </ul>
+  </div>
+</section>
+
+    
+    
+      
+
+<section class="at-section" id="laagsteprijsgarantie" aria-labelledby="gar-titel" style="padding-top: calc(var(--section-gap) + 96px);">
+  <div class="at-gar__kaart at-section--accent" style="max-width: 1376px; margin: 0 auto; background: var(--surface-accent); color: var(--on-accent); border-radius: var(--radius-lg); position: relative; min-height: 520px;">
+    <div class="at-gar__foto" style="position: relative; overflow: visible;">
+      <img src="assets/573e2e80002a97b4f90031f903fef079.png" alt="Monteur van Air Technologie met een airco in zijn handen" style="position: absolute; bottom: 0; left: 6%; height: 620px; width: auto; display: block; border-bottom-left-radius: var(--radius-lg);">
+    </div>
+    <div class="at-gar__tekst" style="padding: var(--space-16) var(--space-16) var(--space-16) var(--space-8); display: flex; flex-direction: column; justify-content: center; gap: var(--space-8);">
+      <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+        <h2 id="gar-titel" class="h1" style="margin: 0; color: var(--on-accent); text-wrap: balance;">De laagste prijs, gegarandeerd</h2>
+      </div>
+      <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3);">
+        
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-weight: 600; font-size: 18px;">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+            €100 extra korting op uw airco
+          </li>
+        
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-weight: 600; font-size: 18px;">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+            €500 extra korting op uw warmtepomp
+          </li>
+        
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-weight: 600; font-size: 18px;">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+            Vaste prijs inclusief installatie en btw
+          </li>
+        
+          <li style="display: flex; align-items: center; gap: var(--space-3); font-weight: 600; font-size: 18px;">
+            <svg width="24" height="24" viewbox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="square" aria-hidden="true" style="flex-shrink: 0;"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+            Geplaatst door onze eigen monteurs
+          </li>
+        
+      </ul>
+      <div>
+        <a class="at-btn at-gar__btn" href="https://wa.me/31683969302" style="background: #ffffff; color: var(--ink); padding: 6px 32px 6px 6px; gap: var(--space-4); font-size: 18px; border-color: #ffffff;">
+          <span aria-hidden="true" style="width: 60px; height: 60px; border-radius: 999px; background: var(--whatsapp); display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;"><svg width="34" height="34" viewbox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.1z"></path></svg></span>
+          Stuur uw offerte via WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+    
+    
+    
+      
+
+<section class="at-section" id="oplossingen" aria-labelledby="opl2-titel">
+  <div style="max-width: var(--container); margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-12);">
+    <div class="at-opl2__kop" style="display: flex; justify-content: space-between; align-items: flex-end; gap: var(--space-6);">
+      <div style="display: flex; flex-direction: column; gap: var(--space-3); max-width: 820px;">
+        <h2 id="opl2-titel" class="h1" style="margin: 0; text-wrap: balance;">Meer oplossingen</h2>
+        <p class="lead" style="margin: 0; color: var(--ink-muted);">Naast airco's en warmtepompen vindt u bij ons ook deze installaties.</p>
+      </div>
+      <a class="at-btn at-btn--link" href="/assortiment" style="flex-shrink: 0;">Bekijk het hele assortiment</a>
+    </div>
+    <ul class="at-opl2__grid" style="list-style: none; margin: 0; padding: 0;">
+      
+        <li>
+          <a class="at-opl2__tegel" href="/cv-ketels">
+            <span class="at-opl2__foto"><img src="assets/21cddbde6f1a27a79a82246f75babe65.jpg" alt="" style="object-fit: cover; mix-blend-mode: normal; padding: 0; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Cv-ketel<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="at-opl2__tegel" href="/vloerverwarming">
+            <span class="at-opl2__foto"><img src="assets/fb017f9bc45c028b6c9ae276400c85b7.jpg" alt="" style="object-fit: cover; mix-blend-mode: normal; padding: 0; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Vloerverwarming<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="at-opl2__tegel" href="/airco/onzichtbaar">
+            <span class="at-opl2__foto"><img src="assets/648ade5d41b2499f63ab00f35ab800bb.jpg" alt="" style="object-fit: cover; mix-blend-mode: normal; padding: 0; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Onzichtbare airco<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="at-opl2__tegel" href="/warmtepompboilers">
+            <span class="at-opl2__foto"><img src="assets/498edd4275c18b3fd3229aaa95c05988.jpg" alt="" style="object-fit: cover; mix-blend-mode: normal; padding: 0; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Warmtepompboiler<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="at-opl2__tegel" href="/laadpalen">
+            <span class="at-opl2__foto"><img src="assets/b6cde0eb515ead85ff8cb64a8633c22d.jpg" alt="" style="object-fit: cover; mix-blend-mode: normal; padding: 0; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Laadpalen<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="at-opl2__tegel" href="/waterontharders">
+            <span class="at-opl2__foto"><img src="assets/bf251ade1facaefec24cb00ede9aa404.jpg" alt="" style="object-fit: cover; mix-blend-mode: normal; padding: 0; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Waterontharder<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="at-opl2__tegel" href="/omkastingen">
+            <span class="at-opl2__foto"><img src="assets/5e09466875c5dfa4ffc18c87eb689ad1.jpg" alt="" style="object-fit: cover; mix-blend-mode: normal; padding: 0; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Omkastingen<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+        <li>
+          <a class="at-opl2__tegel" href="/noodstroom">
+            <span class="at-opl2__foto"><img src="assets/bc8c8797d7c22b173425100976a98a72.jpg" alt="" style="object-fit: contain; mix-blend-mode: multiply; padding: 24px; box-sizing: border-box;"></span>
+            <span class="at-opl2__naam">Noodstroom en aggregaten<svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="var(--brand-blue)" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"></path></svg></span>
+          </a>
+        </li>
+      
+    </ul>
+  </div>
+</section>
+
+    
+    
+      
+
+<section class="at-section" id="reviews" style="padding: calc(var(--section-gap) + 32px) 0; background: var(--surface-alt);" aria-labelledby="rev-titel">
+  <div style="max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); box-sizing: content-box; display: flex; align-items: flex-end; justify-content: space-between; gap: var(--space-8); margin-bottom: var(--space-12);">
+    <h2 id="rev-titel" class="h1" style="margin: 0; text-wrap: balance;">Klanten geven ons een 4,9</h2>
+    <div class="at-rev__pijlen" style="display: flex; gap: var(--space-3); flex-shrink: 0;">
+      <button id="rev-vorige" class="at-rev__pijl" type="button" aria-label="Vorige reviews" aria-controls="rev-track"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></button>
+      <button id="rev-volgende" class="at-rev__pijl" type="button" aria-label="Volgende reviews" aria-controls="rev-track"><svg width="22" height="22" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg></button>
+    </div>
+  </div>
+  <ul id="rev-track" class="at-rev__track" style="list-style: none; margin: 0;" aria-label="Google-reviews">
+    
+      <li class="at-rev__kaart" style="background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-10, 40px); display: flex; flex-direction: column; gap: var(--space-6); box-sizing: border-box;">
+        <span role="img" aria-label="5 van 5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg>
+        </span>
+        <blockquote style="margin: 0; font-size: 19px; line-height: 30px; color: var(--ink);">“2 weken geleden offerte aangevraagd. … Binnen 10 dagen perfect geïnstalleerd. Heel erg beleefd, keurig netjes en schoon gewerkt, en ook nog alle verpakkingsmateriaal mee retour genomen.”</blockquote>
+        <div style="margin-top: auto; padding-top: var(--space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Anton B.</p>
+          <svg width="36" height="36" viewbox="0 0 48 48" role="img" aria-label="Google-review" style="flex-shrink: 0;"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"></path></svg>
+        </div>
+      </li>
+    
+      <li class="at-rev__kaart" style="background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-10, 40px); display: flex; flex-direction: column; gap: var(--space-6); box-sizing: border-box;">
+        <span role="img" aria-label="5 van 5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg>
+        </span>
+        <blockquote style="margin: 0; font-size: 19px; line-height: 30px; color: var(--ink);">“Onze Remeha 4kW hybride warmtepomp is vakkundig en snel geïnstalleerd. Topservice, duidelijke communicatie en direct merkbare besparing.”</blockquote>
+        <div style="margin-top: auto; padding-top: var(--space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Marcel W.</p>
+          <svg width="36" height="36" viewbox="0 0 48 48" role="img" aria-label="Google-review" style="flex-shrink: 0;"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"></path></svg>
+        </div>
+      </li>
+    
+      <li class="at-rev__kaart" style="background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-10, 40px); display: flex; flex-direction: column; gap: var(--space-6); box-sizing: border-box;">
+        <span role="img" aria-label="5 van 5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg>
+        </span>
+        <blockquote style="margin: 0; font-size: 19px; line-height: 30px; color: var(--ink);">“Goede prijs kwaliteit verhouding en zeer vakbekwame monteurs. Snel geleverd en zeer goede service. Kan niet anders zeggen, ik ben zeer tevreden!”</blockquote>
+        <div style="margin-top: auto; padding-top: var(--space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Martijn R.</p>
+          <svg width="36" height="36" viewbox="0 0 48 48" role="img" aria-label="Google-review" style="flex-shrink: 0;"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"></path></svg>
+        </div>
+      </li>
+    
+      <li class="at-rev__kaart" style="background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-10, 40px); display: flex; flex-direction: column; gap: var(--space-6); box-sizing: border-box;">
+        <span role="img" aria-label="4 van 5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--border)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg>
+        </span>
+        <blockquote style="margin: 0; font-size: 19px; line-height: 30px; color: var(--ink);">“De communicatie was duidelijk, de installatie verliep professioneel en sindsdien hebben we flink bespaard op gasverbruik. … Echt een betrouwbaar en kundig bedrijf.”</blockquote>
+        <div style="margin-top: auto; padding-top: var(--space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Ilse G.</p>
+          <svg width="36" height="36" viewbox="0 0 48 48" role="img" aria-label="Google-review" style="flex-shrink: 0;"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"></path></svg>
+        </div>
+      </li>
+    
+      <li class="at-rev__kaart" style="background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-10, 40px); display: flex; flex-direction: column; gap: var(--space-6); box-sizing: border-box;">
+        <span role="img" aria-label="5 van 5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg>
+        </span>
+        <blockquote style="margin: 0; font-size: 19px; line-height: 30px; color: var(--ink);">“Deze mannen hebben zeer goed werk geleverd en advies gegeven van waar wel en niet te plaatsen. … van ons een dikke 10.”</blockquote>
+        <div style="margin-top: auto; padding-top: var(--space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Annemarie B.</p>
+          <svg width="36" height="36" viewbox="0 0 48 48" role="img" aria-label="Google-review" style="flex-shrink: 0;"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"></path></svg>
+        </div>
+      </li>
+    
+      <li class="at-rev__kaart" style="background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-10, 40px); display: flex; flex-direction: column; gap: var(--space-6); box-sizing: border-box;">
+        <span role="img" aria-label="5 van 5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg>
+        </span>
+        <blockquote style="margin: 0; font-size: 19px; line-height: 30px; color: var(--ink);">“Prima offerte, snelle correspondentie, prima plaatsingsmoment … Ik raad Air Technologie aan, vandaar 5 sterren.”</blockquote>
+        <div style="margin-top: auto; padding-top: var(--space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Peter O.</p>
+          <svg width="36" height="36" viewbox="0 0 48 48" role="img" aria-label="Google-review" style="flex-shrink: 0;"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"></path></svg>
+        </div>
+      </li>
+    
+      <li class="at-rev__kaart" style="background: var(--surface); border-radius: var(--radius-lg); padding: var(--space-10, 40px); display: flex; flex-direction: column; gap: var(--space-6); box-sizing: border-box;">
+        <span role="img" aria-label="5 van 5 sterren" style="display: inline-flex; gap: 2px;">
+          <svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="var(--brand-orange)" d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6-4.9-4.6 6.6-.8z"></path></svg>
+        </span>
+        <blockquote style="margin: 0; font-size: 19px; line-height: 30px; color: var(--ink);">“De mannen hebben netjes gewerkt en laten alles schoon en netjes achter.”</blockquote>
+        <div style="margin-top: auto; padding-top: var(--space-6); display: flex; justify-content: space-between; align-items: center; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Eric L.</p>
+          <svg width="36" height="36" viewbox="0 0 48 48" role="img" aria-label="Google-review" style="flex-shrink: 0;"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"></path><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"></path><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"></path><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"></path></svg>
+        </div>
+      </li>
+    
+  </ul>
+  <div style="max-width: var(--container); margin: var(--space-10, 40px) auto 0; padding: 0 var(--gutter); box-sizing: content-box;"><a class="at-btn at-btn--link" href="https://www.google.com/maps/place/Air+Technologie/@51.5776838,4.9271747,17z">Lees alle 30 reviews op Google</a></div>
+</section>
+
+    
+  </main>
+  
+    
+
+<footer class="at-ft" style="font-family: var(--font-sans); background: linear-gradient(180deg, var(--surface-alt) 0, var(--surface-alt) calc(32px + clamp(240px,16vw,320px)), var(--surface-dark) calc(32px + clamp(240px,16vw,320px))); padding-top: 32px;" aria-labelledby="ft-cta-titel">
+  <div style="max-width: calc(var(--container) + 2 * var(--gutter)); box-sizing: border-box; margin: 0 auto; padding: 0 var(--gutter);">
+    <div class="at-ft__f" style="border-radius: var(--radius-lg); background: var(--surface-dark);">
+      <img src="assets/9a296a9627beff21b0a5c145300661d5.jpg" alt="Bussen van Air Technologie bij een woning" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%;">
+      <div class="at-ft__shade" aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(15,22,28,.82) 0%, rgba(15,22,28,.6) 40%, rgba(15,22,28,0) 70%);"></div>
+      <div style="position: relative; padding: clamp(40px, 5.5vw, 112px); max-width: 720px; display: flex; flex-direction: column; gap: var(--space-8); color: var(--ink-inverse);">
+        <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+          <h2 id="ft-cta-titel" class="h1" style="margin: 0; color: var(--ink-inverse); text-wrap: balance;">Benieuwd wat bij uw huis past?</h2>
+          <p class="lead" style="margin: 0; color: var(--ink-inverse);">Plan een adviesgesprek. U krijgt een vaste prijs, inclusief installatie en btw.</p>
+        </div>
+        <div style="display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-6);">
+          <a class="at-btn at-btn--primary" href="/adviesgesprek" style="padding: 16px 28px;">Plan een adviesgesprek</a>
+          <span>of bel <a class="at-ft__bel" href="tel:+31161781369">0161 781 369</a></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="at-ft__kolommen" style="color: var(--ink-inverse); padding: clamp(64px, 6vw, 112px) 0 clamp(48px, 4.5vw, 80px); font-size: 17px;">
+      <div class="at-ft__merk" style="display: flex; flex-direction: column; gap: var(--space-6);">
+        <a href="Home.dc.html" aria-label="Air Technologie, naar de homepage" style="opacity: 1; display: inline-flex;"><img src="assets/2b6be18829c92d22e3efa822cc5e0714.svg" alt="Air Technologie" style="height: 52px; width: auto; display: block;"></a>
+        <div style="display: flex; flex-wrap: wrap; gap: var(--space-3);" aria-label="Keurmerken">
+          
+            <span style="background: var(--surface); border-radius: var(--radius-md, 8px); height: 56px; padding: 0 var(--space-3); display: inline-flex; align-items: center;"><img src="assets/774e556d40754003e9a2e39e9fbb4c03.png" alt="STEK-gecertificeerd" style="max-height: 40px; max-width: 72px; width: auto; display: block;"></span>
+          
+            <span style="background: var(--surface); border-radius: var(--radius-md, 8px); height: 56px; padding: 0 var(--space-3); display: inline-flex; align-items: center;"><img src="assets/d7d13626e38db4e873fdd1417a441f0e.png" alt="Vakmanschap CO" style="max-height: 40px; max-width: 72px; width: auto; display: block;"></span>
+          
+            <span style="background: var(--surface); border-radius: var(--radius-md, 8px); height: 56px; padding: 0 var(--space-3); display: inline-flex; align-items: center;"><img src="assets/dbbd99acfe21c5a9b5eb22f360782588.png" alt="Koolmonoxide vrij" style="max-height: 40px; max-width: 72px; width: auto; display: block;"></span>
+          
+        </div>
+      </div>
+      
+        <nav aria-label="Producten" style="display: flex; flex-direction: column; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Producten</p>
+          <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-4);">
+            <li><a href="/airco">Airco</a></li><li><a href="/warmtepompen">Warmtepompen</a></li><li><a href="/cv-ketels">Cv-ketels</a></li><li><a href="/warmtepompboilers">Warmtepompboilers</a></li><li><a href="/waterontharders">Waterontharders</a></li><li><a href="/assortiment">Hele assortiment</a></li>
+          </ul>
+        </nav>
+      
+        <nav aria-label="Hulp" style="display: flex; flex-direction: column; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Hulp</p>
+          <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-4);">
+            <li><a href="/subsidie">Subsidie</a></li><li><a href="/onderhoud">Onderhoud</a></li><li><a href="/advies">Advies en tips</a></li><li><a href="/contact">Contact</a></li>
+          </ul>
+        </nav>
+      
+        <nav aria-label="Bedrijf" style="display: flex; flex-direction: column; gap: var(--space-4);">
+          <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 20px;">Bedrijf</p>
+          <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-4);">
+            <li><a href="/over-ons">Over ons</a></li><li><a href="/werken-bij">Werken bij</a></li><li><a href="/zakelijk">Zakelijk</a></li><li><a href="/werkgebied">Werkgebied</a></li>
+          </ul>
+        </nav>
+      
+      <div style="display: flex; flex-direction: column; gap: var(--space-4);">
+        <p style="margin: 0; font-family: var(--font-display); font-weight: 600; font-size: 18px;">Contact</p>
+        <ul style="list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: var(--space-3);">
+          <li><a href="tel:+31161781369">0161 781 369</a></li>
+          <li><a href="https://wa.me/31683969302">WhatsApp 06 83 96 93 02</a></li>
+          <li><a href="mailto:info@airtechnologie.nl">info@airtechnologie.nl</a></li>
+        </ul>
+        <address style="font-style: normal; display: flex; flex-direction: column; gap: var(--space-3); opacity: .75;">
+          <span>Ericssonstraat 2, 5121 ML Rijen</span>
+          <span>Ma t/m vr 08:00 tot 17:00</span>
+        </address>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Ericssonstraat+2+Rijen" style="opacity: 1; color: var(--brand-blue); font-weight: 600;">Plan uw route</a>
+      </div>
+    </div>
+
+    <div class="at-ft__onder small" style="color: var(--ink-inverse); border-top: 1px solid rgba(255,255,255,.14); padding: var(--space-6) 0 var(--space-8); display: flex; flex-wrap: wrap; gap: var(--space-4) var(--space-8); align-items: center;">
+      <span style="opacity: .6;">© 2026 Air Technologie</span>
+      <a href="/privacy" style="opacity: .75;">Privacy</a>
+      <a href="/voorwaarden" style="opacity: .75;">Algemene voorwaarden</a>
+      <a href="https://www.instagram.com/airtechnologie/" style="margin-left: auto; display: inline-flex; gap: var(--space-2); align-items: center;"><svg width="20" height="20" viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg>@airtechnologie</a>
+    </div>
+  </div>
+</footer>
+
+  
+  <nav class="at-actie" aria-label="Snel contact">
+    <a class="at-btn at-btn--secondary" href="tel:+31161781369">Bellen</a>
+    <a class="at-btn at-btn--primary" href="/adviesgesprek">Adviesgesprek</a>
+    <a class="at-actie__wa" href="https://wa.me/31683969302" aria-label="WhatsApp"><svg width="26" height="26" viewbox="0 0 24 24" aria-hidden="true"><path fill="#ffffff" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.6-.1 1.1z"></path></svg></a>
+  </nav>
+</div>
+
+<script>
+class DCLogic { constructor(p) { this.props = p || {}; } }
+{
+
+class Component extends DCLogic {
+  // sticky header: weg bij naar beneden scrollen, terug bij omhoog scrollen
+  componentDidMount() {
+    let vorige = 0;
+    this._opScroll = (e) => {
+      const kop = document.getElementById('at-kop');
+      if (!kop) return;
+      const t = e.target;
+      const y = (t === document || t === document.documentElement || t === document.body) ? window.scrollY : (t.scrollTop || 0);
+      if (Math.abs(y - vorige) < 6) return;
+      const omlaag = y > vorige;
+      kop.classList.toggle('is-weg', omlaag && y > 200 && !kop.matches(':hover, :focus-within'));
+      kop.classList.toggle('is-los', y > 0);
+      vorige = y;
+    };
+    document.addEventListener('scroll', this._opScroll, { capture: true, passive: true });
+  }
+  componentWillUnmount() {
+    document.removeEventListener('scroll', this._opScroll, { capture: true });
+  }
+  renderVals() {
+    return {
+      seizoen: this.props.seizoen ?? 'zomer',
+      headerV1: (this.props.header ?? 'v1') === 'v1',
+      heroV1: (this.props.hero ?? 'v1') === 'v1',
+      aircoV1: (this.props.airco ?? 'v1') === 'v1',
+      warmtepompV1: (this.props.warmtepomp ?? 'v1') === 'v1',
+      garantieV1: (this.props.garantie ?? 'v1') === 'v1',
+      oplossingenV1: (this.props.oplossingen ?? 'v2') === 'v1',
+      oplossingenV2: (this.props.oplossingen ?? 'v2') === 'v2',
+      reviewsV1: (this.props.reviews ?? 'v1') === 'v1',
+      merkenV1: (this.props.merken ?? 'v1') === 'v1',
+      footerV1: (this.props.footer ?? 'v1') === 'v1'
+    };
+  }
+}
+
+new Component({}).componentDidMount();
+}
+{
+
+class Component extends DCLogic {
+  componentDidMount() {
+    const track = document.getElementById('rev-track');
+    const stap = dir => () => track && track.scrollBy({ left: dir * 424, behavior: 'smooth' });
+    const v = document.getElementById('rev-vorige'), n = document.getElementById('rev-volgende');
+    if (v) v.addEventListener('click', stap(-1));
+    if (n) n.addEventListener('click', stap(1));
+  }
+  renderVals() {
+    const ster = n => Array.from({ length: 5 }, (_, i) => ({ kleur: i < n ? 'var(--brand-orange)' : 'var(--border)' }));
+    const r = (naam, sterren, tekst) => ({ naam, sterren, sterrenLijst: ster(sterren), tekst });
+    return {
+      titel: 'Klanten geven ons een 4,9',
+      googleUrl: 'https://www.google.com/maps/place/Air+Technologie/@51.5776838,4.9271747,17z',
+      // echte Google-reviews, letterlijk (ingekort met …), opgehaald 20-12-2026; naam als voornaam + initiaal
+      reviews: [
+        r('Anton B.', 5, '2 weken geleden offerte aangevraagd. … Binnen 10 dagen perfect geïnstalleerd. Heel erg beleefd, keurig netjes en schoon gewerkt, en ook nog alle verpakkingsmateriaal mee retour genomen.'),
+        r('Marcel W.', 5, 'Onze Remeha 4kW hybride warmtepomp is vakkundig en snel geïnstalleerd. Topservice, duidelijke communicatie en direct merkbare besparing.'),
+        r('Martijn R.', 5, 'Goede prijs kwaliteit verhouding en zeer vakbekwame monteurs. Snel geleverd en zeer goede service. Kan niet anders zeggen, ik ben zeer tevreden!'),
+        r('Ilse G.', 4, 'De communicatie was duidelijk, de installatie verliep professioneel en sindsdien hebben we flink bespaard op gasverbruik. … Echt een betrouwbaar en kundig bedrijf.'),
+        r('Annemarie B.', 5, 'Deze mannen hebben zeer goed werk geleverd en advies gegeven van waar wel en niet te plaatsen. … van ons een dikke 10.'),
+        r('Peter O.', 5, 'Prima offerte, snelle correspondentie, prima plaatsingsmoment … Ik raad Air Technologie aan, vandaar 5 sterren.'),
+        r('Eric L.', 5, 'De mannen hebben netjes gewerkt en laten alles schoon en netjes achter.')
+      ]
+    };
+  }
+}
+
+new Component({}).componentDidMount();
+}
+</script>
+</body>
+</html>
