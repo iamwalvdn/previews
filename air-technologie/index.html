@@ -129,8 +129,14 @@
 @media (min-width: 768px) {
   .at-section { padding: var(--section-gap) var(--gutter); }
 }
+/* Kopteksten 21-12: een stap kleiner (Wal) */
 @media (min-width: 1024px) {
-  .h1 { font-size: clamp(48px, 3.9vw, 72px); line-height: 1.1; }
+  .h1 { font-size: clamp(40px, 2.8vw, 54px); line-height: 1.12; }
+}
+.at-hero h1.display { font-size: clamp(44px, 3.8vw, 68px) !important; }
+@media (max-width: 767px) {
+  .h1 { font-size: 32px; line-height: 38px; }
+  .at-hero h1.display { font-size: 38px !important; line-height: 42px !important; }
 }
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
