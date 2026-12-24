@@ -1,6 +1,6 @@
 # Previews
 
-Klikbare ontwerpvoorbeelden voor klanten, live op https://preview.iamwal.com (Cloudflare publiceert elke push naar `main`; zie `wrangler.jsonc`).
+Klikbare ontwerpvoorbeelden voor klanten, live op https://previews.iamwal.com (Cloudflare publiceert elke push naar `main`; zie `wrangler.jsonc`).
 Eén map per klant; elke pagina is een eigen `index.html` (`/klant/`, `/klant/projecten/`).
 Alle pagina's hebben `noindex` en `robots.txt` sluit zoekmachines uit.
 
