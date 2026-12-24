@@ -1,6 +1,6 @@
 # Previews
 
-Klikbare ontwerpvoorbeelden voor klanten, live op https://previews.iamwal.nl (Plesk haalt `main` automatisch binnen via een webhook).
+Klikbare ontwerpvoorbeelden voor klanten, live op https://preview.iamwal.com (Cloudflare publiceert elke push naar `main`; zie `wrangler.jsonc`).
 Eén map per klant; elke pagina is een eigen `index.html` (`/klant/`, `/klant/projecten/`).
 Alle pagina's hebben `noindex` en `robots.txt` sluit zoekmachines uit.
 
@@ -14,7 +14,7 @@ Alle pagina's hebben `noindex` en `robots.txt` sluit zoekmachines uit.
    node _tools/export.mjs klant /pad/naar/ontwerp
    ```
 
-4. Commit en push naar `main`. Plesk zet het meteen live.
+4. Commit en push naar `main`. Cloudflare zet het binnen een paar minuten live.
 
 ## Een pagina of klant toevoegen
 
@@ -23,3 +23,5 @@ Alle pagina's hebben `noindex` en `robots.txt` sluit zoekmachines uit.
   Het `blobs`-adres is `https://<canvas-id>.frame.claudeusercontent.com`; afbeeldingen worden eenmalig naar `<klant>/assets/` gehaald.
 
 Links tussen pagina's (`href="#"` in het ontwerp) moeten in het ontwerp naar de echte paden wijzen, zoals `/klant/projecten/`.
+
+Bestanden die niet online mogen, staan in `.assetsignore`.
