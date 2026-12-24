@@ -1,9 +1,9 @@
-// Cloudflare Workers: serveert deze map als statische bestanden op preview.iamwal.com.
+// Cloudflare Workers: serveert deze map als statische bestanden op previews.iamwal.com.
 {
   "name": "previews",
   "compatibility_date": "2026-12-01",
   "assets": { "directory": "." },
-  "routes": [{ "pattern": "preview.iamwal.com", "custom_domain": true }],
+  "routes": [{ "pattern": "previews.iamwal.com", "custom_domain": true }],
   // Verplicht voor de voorbeeldversie die Cloudflare per PR bouwt; mag leeg zijn
   "previews": {}
 }
